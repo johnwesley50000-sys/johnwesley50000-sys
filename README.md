@@ -1,86 +1,51 @@
-# Olá, eu sou o Jonh Wesley 👋
+# Oi, eu sou o Jonh Wesley 👋
 
-**Desenvolvedor Full Stack** · Pacatuba, Ceará, Brasil
+Sou desenvolvedor full stack em Pacatuba, no Ceará, e estou cursando Análise e Desenvolvimento de Sistemas (ADS).
 
-Transformo processos feitos em planilhas, e-mail e mensagens em sistemas web usados no dia a dia. Trabalho da interface ao banco de dados, passando por integrações e publicação.
+Meu trabalho costuma começar com alguém mostrando uma planilha que já não dá conta ou um processo que vive perdido no WhatsApp. Eu converso com quem usa, entendo onde trava e transformo aquilo em um sistema que a equipe consegue usar no dia a dia.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/jonh-wesley-130b542a9)
 [![E-mail](https://img.shields.io/badge/E--mail-C5221F?style=flat-square)](mailto:johnwesley50000@gmail.com)
 
----
+## O que eu já construí
 
-## Stack e ferramentas
+A maior parte do meu código está em repositórios privados de empresas, então conto aqui o que fiz, sem expor nada interno.
 
-| Área | Tecnologias |
+**Sistema de gestão de leads e atendimento**<br>
+É o projeto em que mais coloquei a mão. Trabalho em equipe e sou o principal desenvolvedor. Fiz boa parte das telas, os painéis que a gestão acompanha, o chat interno, os chamados de TI e a leitura automática das planilhas que antes eram conferidas à parte. Também preparei a hospedagem na AWS.<br>
+`React` `TypeScript` `Supabase` `AWS Amplify`
+
+**Portais de intranet**<br>
+Cada setor abre o portal e encontra o próprio Gmail e Google Drive ali dentro, junto com os comunicados e informes da empresa. O login é validado no servidor, com senhas protegidas por hash.<br>
+`PHP` `JavaScript` `Tailwind CSS` `Google APIs`
+
+**Sistema de gestão clínica**<br>
+O sistema reúne agendamento, relatórios e supervisão técnica de uma clínica em um só lugar. É um projeto em equipe, e a minha parte passa por ouvir as áreas para levantar o que precisam, participar do desenvolvimento, testar as funcionalidades antes de chegarem a quem usa e dar suporte no dia a dia.<br>
+`React` `TypeScript` `Supabase` `Tailwind CSS`
+
+**Esteira de assinatura de contratos**<br>
+Ainda é um protótipo, com dados fictícios. Mostra o caminho do contrato em um Kanban, da triagem até a assinatura, e avisa quando algo está duplicado ou parado.<br>
+`React` `TypeScript` `PL/pgSQL`
+
+**Casal Inteligente**<br>
+Meu projeto pessoal, e um dos que mais gosto: um controle financeiro para duas pessoas. O que um lança aparece na hora para o outro. Se a internet cair, o app continua funcionando (offline-first) e sincroniza tudo quando a conexão volta. Cada casal só acessa os próprios dados, e os cálculos têm testes automatizados.<br>
+`JavaScript` `Supabase` `Node.js`
+
+**Site institucional para clínica**<br>
+Páginas da clínica e dos profissionais, contato por WhatsApp e publicação automática a cada atualização.<br>
+`HTML` `JavaScript` `GitHub Actions`
+
+## Com o que eu trabalho
+
+| | |
 |---|---|
-| **Frontend** | TypeScript, JavaScript, React, Vite, Tailwind CSS, HTML, CSS |
-| **Backend e banco** | PHP, Supabase, PostgreSQL, PL/pgSQL, Row Level Security |
-| **Cloud e deploy** | AWS Amplify, Vercel, Hostinger, GitHub Actions |
-| **Integrações e automações** | Gmail API, Google Drive API, Google Planilhas, WhatsApp |
+| **Frontend** | React, TypeScript, JavaScript, Tailwind CSS, Vite |
+| **Backend e banco** | PHP, Supabase, PostgreSQL |
+| **Publicação** | AWS Amplify, Vercel, Hostinger, GitHub Actions |
+| **Integrações** | Gmail, Google Drive, Google Planilhas, WhatsApp |
 
----
+Uso o Claude Code no desenvolvimento, e isso aparece nos meus commits. Ele me ajuda a entregar mais rápido, mas entender o problema continua sendo a parte mais importante.
 
-## Experiência e projetos em destaque
+## Vamos conversar?
 
-Boa parte do meu trabalho está em repositórios privados de empresas. Por isso, descrevo aqui o que foi construído, sem código nem dados internos.
-
-### Sistema de gestão de leads e atendimento
-*Principal desenvolvedor, em equipe · React, TypeScript, Supabase, AWS Amplify*
-
-- Interface completa do sistema: navegação, identidade visual e modo claro e escuro
-- Painéis de indicadores por atendente e acompanhamento da jornada dos leads por etapa
-- Controle do robô de atendimento, com relatórios diários e estado em tempo real
-- Leitura automática de planilhas para alimentar os relatórios
-- Chat interno por setor e módulo de chamados de TI
-- Cadastro de usuários com aprovação do administrador
-- Envio automático dos cadastros prontos para a etapa de contrato
-- Configuração da hospedagem na AWS Amplify
-
-### Sistema de gestão clínica
-*Projeto em equipe*
-
-- Levantamento de requisitos com as áreas que usam o sistema
-- Participação no desenvolvimento
-- Testes e validação de funcionalidades
-- Suporte aos usuários
-
-### Portais de intranet corporativa
-*PHP, JavaScript, Tailwind CSS, Google APIs*
-
-- Gmail e Google Drive de cada setor dentro do próprio portal
-- Login validado no servidor, com senhas em hash, controle de sessão e proteção CSRF
-- Comunicação interna por e-mail e publicação de informes por setor
-- Identidade visual por empresa e modo claro e escuro
-
-### Esteira de assinatura de contratos
-*Protótipo com dados fictícios · React, TypeScript, PL/pgSQL*
-
-- Quadro Kanban, da triagem ao contrato assinado
-- Ambientes separados por empresa parceira
-- Alertas de duplicidade e de processos parados
-- Exportação em planilha e relatório em PDF
-
-### Casal Inteligente
-*Projeto pessoal · JavaScript, Supabase, Node.js test runner*
-
-- Controle financeiro a dois, com sincronização em tempo real
-- Funciona sem internet e envia as alterações quando a conexão volta
-- Acesso aos dados protegido por Row Level Security
-- Testes automatizados dos cálculos
-
-### Site institucional para clínica
-*HTML, JavaScript, GitHub Actions*
-
-- Páginas institucionais e perfil individual dos profissionais
-- Atendimento por WhatsApp, mapa e ajustes de SEO
-- Publicação automática a cada atualização
-
----
-
-## Como eu trabalho
-
-- **Do problema à solução:** entendo o processo de quem usa antes de desenhar a tela.
-- **Segurança no servidor e no banco:** as permissões não dependem só da interface.
-- **Desenvolvimento assistido por IA:** uso o Claude Code para acelerar as entregas.
-
-📫 Vamos conversar: [johnwesley50000@gmail.com](mailto:johnwesley50000@gmail.com)
+Se você tem um processo que dá mais trabalho do que deveria, me escreve: [johnwesley50000@gmail.com](mailto:johnwesley50000@gmail.com)
